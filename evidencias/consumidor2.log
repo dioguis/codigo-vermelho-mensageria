@@ -1,0 +1,30 @@
+Consumidor 271 | Guia G-R-001 | Hospital: Hospital Português
+Mensagem processada e excluída.
+Consumidor 271 | Guia G-R-002 | Hospital: Hospital Português
+Mensagem processada e excluída.
+Consumidor 271 | Guia G-R-006 | Hospital: Hospital Português
+Mensagem processada e excluída.
+Consumidor 271 | Guia G-R-008 | Hospital: Hospital Português
+Mensagem processada e excluída.
+Consumidor 271 | Guia G-R-003 | Hospital: Hospital Português
+Mensagem processada e excluída.
+Consumidor 271 | Guia G-R-010 | Hospital: Hospital Português
+Mensagem processada e excluída.
+Consumidor 271 | Guia G-R-009 | Hospital: Hospital Português
+Mensagem processada e excluída.
+Consumidor 271 | Guia G-R-014 | Hospital: Hospital Português
+Mensagem processada e excluída.
+Consumidor 271 | Guia G-R-018 | Hospital: Hospital Português
+Mensagem processada e excluída.
+Consumidor 271 | Guia G-R-019 | Hospital: Hospital Português
+Mensagem processada e excluída.
+Falha no processamento: Mensagem sem requisicaoId. Tentativa: 2. Mensagem mantida na fila.
+Falha no processamento: Mensagem sem requisicaoId. Tentativa: 3. Mensagem mantida na fila.
+Falha no processamento: Mensagem sem requisicaoId. Tentativa: 4. Mensagem mantida na fila.
+Falha no processamento: Mensagem sem requisicaoId. Tentativa: 7. Mensagem mantida na fila.
+Falha no processamento: Mensagem sem requisicaoId. Tentativa: 8. Mensagem mantida na fila.
+Falha no processamento: Mensagem sem requisicaoId. Tentativa: 9. Mensagem mantida na fila.
+Falha no processamento: Mensagem sem requisicaoId. Tentativa: 10. Mensagem mantida na fila.
+Falha no processamento: Mensagem sem requisicaoId. Tentativa: 13. Mensagem mantida na fila.
+Falha no processamento: Mensagem sem requisicaoId. Tentativa: 14. Mensagem mantida na fila.
+Falha no processamento: Mensagem sem requisicaoId. Tentativa: 17. Mensagem mantida na fila.
